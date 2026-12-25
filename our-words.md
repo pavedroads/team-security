@@ -17,4 +17,4 @@ Two of these sound alike. A **pass** says who you are. A **permit** says what ma
 | **strong account** | an account that can change what our rules protect. There are few. When one is used, somebody else hears of it |
 | **pause, block** | **pause** stops what runs. **Block** keeps an image from ever starting again |
 
-Cell, tier and draft are [words of Platform](https://github.com/pavedroads/team-platform/blob/main/our-words.md). Words that all teams share stand in [the handbook](https://pavedroads.dev/look-up/words/).
+Cell, tier and draft are [words of Platform](https://github.com/pavedroads/team-platform/blob/main/our-words.md). Words that all teams share stand in [the handbook](https://pavedroads.github.io/handbook/look-up/words/).

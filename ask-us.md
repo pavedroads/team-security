@@ -27,7 +27,7 @@ Say who needs it, what for, which data leaves us, and until when. "For the proje
 ## What others have asked
 
 **It is Friday evening, and nobody can read my change. Can I have an exception?**
-Not from this rule. Your buddy team can read it. Going back needs nobody. [SEC-03](https://pavedroads.dev/rules/sec-03/)
+Not from this rule. Your buddy team can read it. Going back needs nobody. [SEC-03](https://pavedroads.github.io/handbook/rules/sec-03/)
 
 **The rule is wrong for us.**
 Then show us the case: what you wanted to do, and what it cost you. One good case is enough to look at a rule again.
@@ -38,5 +38,5 @@ Ask in the same place. A person answers within two weeks, and within 5 working d
 
 ## Not there yet
 
-- The command `pave`. Until it is there, ask for a yes in an issue. Only more time with SEC-04 goes [the private way](https://github.com/pavedroads/.github/blob/main/SECURITY.md), because an issue would show strangers an open flaw. [What runs today](https://pavedroads.dev/look-up/what-runs-today/)
+- The command `pave`. Until it is there, ask for a yes in an issue. Only more time with SEC-04 goes [the private way](https://github.com/pavedroads/.github/blob/main/SECURITY.md), because an issue would show strangers an open flaw. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/)
 - Your issue does not become a card on [our board](https://github.com/orgs/pavedroads/projects/10) by itself. Until it does, everything stands in the issue.

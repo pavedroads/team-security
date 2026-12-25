@@ -42,4 +42,4 @@ Platform is our buddy team, and we are theirs. When none of us is there, Platfor
 
 ## Not there yet
 
-Porthos, our alarms, the emergency key, and the page where we say yes. This page is from 25 December 2026, when they were still being built. [What runs today](https://pavedroads.dev/look-up/what-runs-today/)
+Porthos, our alarms, the emergency key, and the page where we say yes. This page is from 25 December 2026, when they were still being built. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/)
