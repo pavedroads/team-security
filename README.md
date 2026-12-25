@@ -30,6 +30,6 @@ No secret, no customer, no incident, no open flaw. Everybody can read these page
 
 ## Not there yet
 
-These pages are from 25 December 2026. On that day most of our checks were still being built, and so was the command `pave`. Until it is there, nobody can stop a release with `pave refuse`. Somebody did something in your name? [Tell us in private](https://github.com/pavedroads/.github/blob/main/SECURITY.md). [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/) is the list that counts.
+These pages are from 25 December 2026, the first day of the platform. Until now only made-up people have said yes, in rehearsals. Somebody did something in your name? `pave refuse` with its number and `--not-me`, and [tell us in private](https://github.com/pavedroads/.github/blob/main/SECURITY.md). [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/) is the list that counts.
 
 Our wikis and the handbook are [one site with one search](https://pavedroads.github.io/handbook/teams/).
