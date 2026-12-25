@@ -7,7 +7,7 @@ The people, the companies and the incidents on these pages are invented.
 | You are here because | Go to |
 |---|---|
 | somebody did something in your name | [That was not me](https://pavedroads.dev/do/that-was-not-me/). You may stop it alone, at once |
-| a key or a password got out | [Change it first](https://pavedroads.dev/no/something-private/), then tell us |
+| a key or a password got out | [Change it first](https://pavedroads.dev/no/a-key-got-out/), then tell us |
 | you found a flaw | [Tell us in private](https://github.com/pavedroads/.github/blob/main/SECURITY.md), never in an issue |
 | a rule says no | [The ten rules](https://pavedroads.dev/rules/) |
 | you need a yes from us | [Ask us](ask-us.md) |
