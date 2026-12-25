@@ -6,7 +6,7 @@ Two of these sound alike. A **pass** says who you are. A **permit** says what ma
 |---|---|
 | **pass** | the proof of who you are. The sign-in gives one to a person for some minutes, and a cluster gives one to a program for an hour |
 | **permit** | the signature behind a yes: this app, in this place, with this image. Production starts nothing without it |
-| **Porthos** | our scanner. It looks at every image that runs or will run, each day at six and before each release |
+| **Porthos** | our scanner. It looks at every image that runs or will run, each day at five and before each release |
 | **the signature `ready`** | Porthos has looked at this image, and nothing holds it up. It counts for 48 hours. Everywhere else "ready" means that people can use it |
 | **finding** | one flaw, with each app that has it, and the last day to mend it |
 | **attacked** | somebody uses this flaw already. Then there are no 14 days |
