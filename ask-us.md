@@ -36,7 +36,6 @@ Then show us the case: what you wanted to do, and what it cost you. One good cas
 
 Ask in the same place. A person answers within two weeks, and within 5 working days when it is a flaw.
 
-## Not there yet
+## Where your issue goes
 
-- The command `pave`. Until it is there, ask for a yes in an issue. Only more time with SEC-04 goes [the private way](https://github.com/pavedroads/.github/blob/main/SECURITY.md), because an issue would show strangers an open flaw. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/)
-- Your issue does not become a card on [our board](https://github.com/orgs/pavedroads/projects/10) by itself. Until it does, everything stands in the issue.
+It becomes a card in the Inbox of [our board](https://github.com/orgs/pavedroads/projects/10) within the hour. You don't work here? Then one of us puts it there by hand.
