@@ -26,7 +26,7 @@ The people, the companies and the incidents on these pages are invented.
 
 ## What never stands here
 
-No secret, no customer's name, no open flaw. What went wrong may stand here once it is over. Everybody can read these pages, also people who look for a way in.
+No secret, no customer, no incident, no open flaw. Everybody can read these pages, also people who look for a way in.
 
 ## Not there yet
 
