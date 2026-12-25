@@ -18,7 +18,7 @@ All else waits until the morning. A tired yes is a bad yes.
 
 - **In the morning** we read what our scanner Porthos found at five. Then we answer who asked for a door, an exception or a person.
 - **Once a week** we look at the flaws that have no fix yet.
-- **Once a month** we look at what no program can see: eight switches at GitHub, and who was let onto a board by hand.
+- **Once a month** we look at what no program can see: [ten switches at GitHub](https://github.com/pavedroads/team-platform/blob/main/org/github.md#buttons-that-only-an-owner-can-press), and who was let onto a board by hand.
 - **Every six months** we read the list of strong accounts, name by name.
 
 ## What we care about
@@ -42,4 +42,4 @@ Platform is our buddy team, and we are theirs. When none of us is there, Platfor
 
 ## Not there yet
 
-On 25 December 2026 no test tries the last lock each hour. Most of the alarms above are written, and have never rung for real. No real person has a key for a yes or for an emergency. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/)
+On 25 December 2026 most of the alarms above are written, and have never rung for real. The hourly test of the last lock runs, and has ended well each time. No real person has a key for a yes or for an emergency. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/)
