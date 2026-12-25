@@ -32,4 +32,4 @@ No secret, no customer, no incident, no open flaw. Everybody can read these page
 
 These pages are from 25 December 2026. On that day most of our checks were still being built, and so was the command `pave`. Until it is there, nobody can stop a release with `pave refuse`. Somebody did something in your name? [Tell us in private](https://github.com/pavedroads/.github/blob/main/SECURITY.md). [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/) is the list that counts.
 
-A link to `pavedroads.dev` does not open? Take the same path behind `https://pavedroads.github.io/handbook`.
+Our wikis and the handbook are [one site with one search](https://pavedroads.github.io/handbook/teams/).
