@@ -42,4 +42,4 @@ Platform is our buddy team, and we are theirs. When none of us is there, Platfor
 
 ## Not there yet
 
-On 25 December 2026 most of the alarms above are written, and have never rung for real. The hourly test of the last lock runs, and has ended well each time. No real person has a key for a yes or for an emergency. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/)
+On 25 December 2026 most of the alarms above are written, and have never rung for real. The hourly test of the last lock runs, and has ended well each time. No real person has a key for a yes or for an emergency. [What runs today](https://pavedroads.github.io/company-handbook/look-up/what-runs-today/)

@@ -27,7 +27,7 @@ Say who needs it, what for, which data leaves us, and until when. "For the proje
 ## What others have asked
 
 **It is Friday evening, and nobody can read my change. Can I have an exception?**
-Not from this rule. Your buddy team can read it. Going back needs nobody. [SEC-03](https://pavedroads.github.io/handbook/rules/sec-03/)
+Not from this rule. Your buddy team can read it. Going back needs nobody. [SEC-03](https://pavedroads.github.io/company-handbook/rules/sec-03/)
 
 **The rule is wrong for us.**
 Then show us the case: what you wanted to do, and what it cost you. One good case is enough to look at a rule again.

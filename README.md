@@ -6,15 +6,15 @@ The people, the companies and the incidents on these pages are invented.
 
 | You are here because | Go to |
 |---|---|
-| somebody did something in your name | [That was not me](https://pavedroads.github.io/handbook/do/that-was-not-me/). You may stop it alone, at once |
-| a key or a password got out | [Change it first](https://pavedroads.github.io/handbook/no/a-key-got-out/), then tell us |
+| somebody did something in your name | [That was not me](https://pavedroads.github.io/company-handbook/do/that-was-not-me/). You may stop it alone, at once |
+| a key or a password got out | [Change it first](https://pavedroads.github.io/company-handbook/no/a-key-got-out/), then tell us |
 | you found a flaw | [Tell us in private](https://github.com/pavedroads/.github/blob/main/SECURITY.md), never in an issue |
-| a rule says no | [The ten rules](https://pavedroads.github.io/handbook/rules/) |
+| a rule says no | [The ten rules](https://pavedroads.github.io/company-handbook/rules/) |
 | you need a yes from us | [Ask us](ask-us.md) |
 
 <!-- pave:card:start -->
 
-[Our team file](https://github.com/pavedroads/org/blob/main/teams/security.yaml) says who leads us, who we are, and which team is our buddy. [The rota](https://github.com/pavedroads/org/blob/main/rota.yaml) says who is on call. One day Pave writes all of this here, as a card. No program does that yet.
+[Our team file](https://github.com/pavedroads/company-org/blob/main/teams/security.yaml) says who leads us, who we are, and which team is our buddy. [The rota](https://github.com/pavedroads/company-org/blob/main/rota.yaml) says who is on call. One day Pave writes all of this here, as a card. No program does that yet.
 
 <!-- pave:card:end -->
 
@@ -30,6 +30,6 @@ No secret, no customer, no incident, no open flaw. Everybody can read these page
 
 ## Not there yet
 
-These pages are from 25 December 2026, the first day of the platform. Until now only made-up people have said yes, in rehearsals. Somebody did something in your name? `pave refuse` with its number and `--not-me`, and [tell us in private](https://github.com/pavedroads/.github/blob/main/SECURITY.md). [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/) is the list that counts.
+These pages are from 25 December 2026, the first day of the platform. Until now only made-up people have said yes, in rehearsals. Somebody did something in your name? `pave refuse` with its number and `--not-me`, and [tell us in private](https://github.com/pavedroads/.github/blob/main/SECURITY.md). [What runs today](https://pavedroads.github.io/company-handbook/look-up/what-runs-today/) is the list that counts.
 
-Our wikis and the handbook are [one site with one search](https://pavedroads.github.io/handbook/teams/).
+Our wikis and the handbook are [one site with one search](https://pavedroads.github.io/company-handbook/teams/).
