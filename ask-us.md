@@ -12,6 +12,8 @@
 | a new person, approver or team | `pave team add`, `pave team create` | until one of us has looked |
 | to open your app to the outside | nothing. Your pull request asks us by itself | until one of us has read that line |
 
+[The drawing on our front page](README.md) says the same as this table. Whoever changes a row here changes it there.
+
 **Anything else?** [Open an issue](https://github.com/pavedroads/team-security/issues/new/choose). We read new ones every working morning.
 
 ## So that we can say yes at once
@@ -23,6 +25,7 @@ Say who needs it, what for, which data leaves us, and until when. "For the proje
 - going back, or stopping something: you alone
 - a look inside production: somebody else who works on the app
 - putting a version live: an approver of your team
+- ending an app or a database: an approver of your team, and never alone
 
 ## What others have asked
 
