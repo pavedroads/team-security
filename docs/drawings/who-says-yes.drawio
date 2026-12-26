@@ -21,7 +21,7 @@
     <mxCell id="you" value="&lt;b style=&quot;font-size:21px;color:#115E4F&quot;&gt;You,&lt;br&gt;in any team&lt;/b&gt;" style="rounded=1;absoluteArcSize=1;arcSize=14;html=1;whiteSpace=wrap;fillColor=#E7F4EF;strokeColor=#83B9A9;strokeWidth=2;align=center;verticalAlign=middle;spacing=10;spacingLeft=0;spacingRight=0;fontFamily=Helvetica;fontSize=17;fontColor=#3A6156;fontStyle=0;" vertex="1" parent="1">
      <mxGeometry x="40" y="100" width="160" height="618" as="geometry" />
     </mxCell>
-    <mxCell id="nobody" value="NOBODY HAS TO AGREE&amp;nbsp; &lt;span style=&quot;font-weight:normal;color:#3A6156&quot;&gt;you alone, or whoever is on call&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=16;html=1;whiteSpace=wrap;container=1;collapsible=0;recursiveResize=0;fillColor=#E7F4EF;strokeColor=#83B9A9;strokeWidth=2;align=left;verticalAlign=top;spacing=0;spacingLeft=46;spacingTop=7;spacingRight=10;fontFamily=Helvetica;fontSize=17;fontColor=#115E4F;fontStyle=1;" vertex="1" parent="1">
+    <mxCell id="nobody" value="NOBODY HAS TO AGREE&amp;nbsp; &lt;span style=&quot;font-weight:normal;color:#3A6156&quot;&gt;an engineer alone, or whoever is on call&lt;/span&gt;" style="rounded=1;absoluteArcSize=1;arcSize=16;html=1;whiteSpace=wrap;container=1;collapsible=0;recursiveResize=0;fillColor=#E7F4EF;strokeColor=#83B9A9;strokeWidth=2;align=left;verticalAlign=top;spacing=0;spacingLeft=46;spacingTop=7;spacingRight=10;fontFamily=Helvetica;fontSize=17;fontColor=#115E4F;fontStyle=1;" vertex="1" parent="1">
      <mxGeometry x="370" y="100" width="790" height="124" as="geometry" />
     </mxCell>
     <mxCell id="nobody-icon" value="" style="shape=image;html=1;aspect=fixed;imageAspect=1;strokeColor=none;fillColor=none;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMxQjdBNjQiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTkgMjF2LTJhNCA0IDAgMCAwLTQtNEg5YTQgNCAwIDAgMC00IDR2MiIgLz4gPGNpcmNsZSBjeD0iMTIiIGN5PSI3IiByPSI0IiAvPjwvc3ZnPg==;" vertex="1" parent="nobody">
@@ -74,7 +74,7 @@
       <mxGeometry x="530" y="44" width="246" height="76" as="geometry" />
      </mxCell>
     </UserObject>
-    <UserObject label="&lt;b style=&quot;font-size:21px;color:#172235&quot;&gt;Open an app, or protect it less&lt;/b&gt;&lt;br&gt;a line in &lt;font face=&quot;Courier New&quot; style=&quot;font-size:15.64px&quot;&gt;app.yaml&lt;/font&gt; asks us by itself" link="https://github.com/pavedroads/team-security/blob/main/ask-us.md" id="open">
+    <UserObject label="&lt;b style=&quot;font-size:21px;color:#172235&quot;&gt;Open an app to the outside&lt;/b&gt;&lt;br&gt;or protect it less: a line in &lt;font face=&quot;Courier New&quot; style=&quot;font-size:15.64px&quot;&gt;app.yaml&lt;/font&gt; asks us" link="https://github.com/pavedroads/team-security/blob/main/ask-us.md" id="open">
      <mxCell style="rounded=1;absoluteArcSize=1;arcSize=14;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#CBD5DE;strokeWidth=2;align=left;verticalAlign=middle;spacing=10;spacingLeft=4;spacingRight=0;fontFamily=Helvetica;fontSize=17;fontColor=#4A5868;fontStyle=0;" vertex="1" parent="us">
       <mxGeometry x="14" y="132" width="416.667" height="76" as="geometry" />
      </mxCell>
@@ -112,7 +112,7 @@
       <mxPoint x="0" y="0" as="offset" />
      </mxGeometry>
     </mxCell>
-    <mxCell id="says" value="Going back needs nobody, going live needs your own approver, opening a door needs us." style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=0;fontFamily=Helvetica;fontSize=22;fontColor=#172235;fontStyle=2;" vertex="1" parent="1">
+    <mxCell id="says" value="Going back needs nobody, going live needs your own approver, a door to the outside needs us." style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=0;fontFamily=Helvetica;fontSize=22;fontColor=#172235;fontStyle=2;" vertex="1" parent="1">
      <mxGeometry x="40" y="886" width="1120" height="30" as="geometry" />
     </mxCell>
     <mxCell id="key-0" value="" style="rounded=1;absoluteArcSize=1;arcSize=6;fillColor=#E7F4EF;strokeColor=#83B9A9;strokeWidth=2;" vertex="1" parent="1">
