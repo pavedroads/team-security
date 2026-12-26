@@ -4,6 +4,10 @@ We write the ten rules, decide which doors open to the outside, and look for wha
 
 The people, the companies and the incidents on these pages are invented.
 
+![Going back a version or stopping an app needs nobody. A new version, the end of an app, a look inside production or a secret there needs a yes from your own team. Security has to agree when an app calls another company, opens to the outside or needs more time with a rule, and when somebody new comes in.](docs/drawings/who-says-yes.png)
+
+*Its source is [who-says-yes.drawio](docs/drawings/who-says-yes.drawio), and [this is how to change it](https://pavedroads.github.io/company-handbook/do/change-a-drawing/).*
+
 | You are here because | Go to |
 |---|---|
 | somebody did something in your name | [That was not me](https://pavedroads.github.io/company-handbook/do/that-was-not-me/). You may stop it alone, at once |
