@@ -16,7 +16,7 @@ All else waits until the morning. A tired yes is a bad yes.
 
 ## Our days
 
-- **In the morning** we read what our scanner Porthos found at five. Then we answer who asked for a door, an exception or a person.
+- **In the morning** we read what our scanner found at five. Then we answer who asked for a door, an exception or a person.
 - **Once a week** we look at the flaws that have no fix yet.
 - **Once a month** we look at what no program can see: [ten switches at GitHub](https://github.com/pavedroads/team-platform/blob/main/org/github.md#buttons-that-only-an-owner-can-press), and who was let onto a board by hand.
 - **Every six months** we read the list of strong accounts, name by name.
